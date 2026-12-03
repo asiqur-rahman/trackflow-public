@@ -1,7 +1,7 @@
 {
   "channels": {
     "stable": {
-      "version": "9.5.61",
+      "version": "9.5.62",
       "released": "2026-12-03",
       "images": {
         "aio": "asiqurrahman/trackflow:production",
