@@ -1,8 +1,8 @@
 {
   "channels": {
     "stable": {
-      "version": "10.0.22",
-      "released": "2026-12-22",
+      "version": "10.0.23",
+      "released": "2026-12-23",
       "images": {
         "aio": "asiqurrahman/trackflow:production",
         "mcp": "asiqurrahman/trackflow-mcp:production",
